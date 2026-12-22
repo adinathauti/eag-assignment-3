@@ -1,0 +1,7 @@
+/* Highlights are painted with the CSS Custom Highlight API, so the page's own DOM is never modified. */
+::highlight(scrapbook-yellow) { background-color: rgba(255, 214, 10, 0.6); color: #111; }
+::highlight(scrapbook-green)  { background-color: rgba(120, 220, 120, 0.6); color: #111; }
+::highlight(scrapbook-blue)   { background-color: rgba(120, 180, 255, 0.6); color: #111; }
+::highlight(scrapbook-pink)   { background-color: rgba(255, 140, 190, 0.6); color: #111; }
+::highlight(scrapbook-orange) { background-color: rgba(255, 170, 80, 0.65); color: #111; }
+::highlight(scrapbook-flash)  { background-color: rgba(255, 90, 0, 0.85); color: #000; }

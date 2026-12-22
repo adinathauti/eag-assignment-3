@@ -1,0 +1,21 @@
+# secrets
+.env
+.env.*
+*.key
+keys.json
+
+# dependencies
+node_modules/
+
+# demo video tooling and artefacts (kept local; the video lives on YouTube)
+demo/
+*.mp4
+*.webm
+*.mkv
+
+# generated output (test screenshots, exports)
+tests-e2e/out/
+
+# OS / editor
+.DS_Store
+Thumbs.db
