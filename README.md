@@ -10,7 +10,7 @@
 ![Bring your own key](https://img.shields.io/badge/API%20key-bring%20your%20own-orange)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
-▶ **Demo video:** link to be added after upload
+▶ **Demo video:** https://youtu.be/l7ANpIYeqQ0
 
 <img src="docs/images/02-agent-quote-check.png" alt="The agent's reasoning chain in the side panel" width="340">
 
